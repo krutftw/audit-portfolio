@@ -8,6 +8,7 @@ Kurt Landman, Perth, Australia. I review DeFi contracts, blockchain runtimes, an
 
 | Competition | Result | Placement | Public record |
 | --- | --- | --- | --- |
+| Plether | 3 Critical · 6 High · 1 Medium · 3 Low | 24th | [Immunefi leaderboard](https://immunefi.com/audit-competition/plether/leaderboard) |
 | ENS | 17 Critical · 1 High · 4 Medium · 1 Low | **15th of 186 listed researchers** | [Immunefi leaderboard](https://immunefi.com/audit-competition/audit-competition-ens/leaderboard/) |
 | Firelight | 2 High | **2nd of 133** | [Immunefi leaderboard](https://immunefi.com/audit-competition/audit-comp-firelight-1/leaderboard/) |
 | Quantus | 1 Critical · 1 High | **8th of 65** | [Immunefi leaderboard](https://immunefi.com/audit-competition/audit-comp-quantus/leaderboard/) |
@@ -16,9 +17,9 @@ Kurt Landman, Perth, Australia. I review DeFi contracts, blockchain runtimes, an
 | Base Azul | 1 Medium | 53rd | [Immunefi leaderboard](https://immunefi.com/audit-competition/audit-comp-base-azul/leaderboard/) |
 | Morpho Midnight | 1 Low | — | [Cantina finding](https://cantina.xyz/code/4679e0fa-85f7-4ea5-8827-ee6c70bdee6b/findings/652) |
 
-ENS credits **23 valid submissions: 1 Chief and 22 duplicates**, plus 1 separate Insight. The **17 Critical-rated submissions** are the highest Critical count among the leaderboard's 186 listed researchers. These counts include duplicates and do not represent unique vulnerabilities.
+ENS credits **23 valid submissions: 1 Chief and 22 duplicates**, plus 1 separate Insight (the **17 Critical-rated submissions** are the highest Critical count among the leaderboard's 186 listed researchers). Plether credits **13 valid scored submissions plus 2 standalone Insights** (15 published paid reports). These counts include duplicates and do not represent unique vulnerabilities.
 
-Verified on 23 November 2026, the [Immunefi profile](https://immunefi.com/profile/Tradi3/) lists **Top Ranked (#82 all time, #61 in 2026)**, with **29 published paid audit competition reports (18 Critical, 4 High, 5 Medium, 1 Low, 1 Insight)** across the published competitions above and **$5,946** in paid earnings. Only publicly published competitions are listed here; totals include accepted duplicate reports.
+Verified on 14 December 2026, the [Immunefi profile](https://immunefi.com/profile/Tradi3/) lists **Top Ranked (#67 all time, #56 in 2026)**, with **44 published paid audit competition reports (21 Critical, 10 High, 6 Medium, 4 Low, 3 Insight)** across the published competitions above and **$6,473** in total paid earnings. Only publicly published competitions are listed here; totals include accepted duplicate reports.
 
 ## Published findings & write-ups
 
@@ -26,6 +27,12 @@ Verified on 23 November 2026, the [Immunefi profile](https://immunefi.com/profil
 
 | Competition | Severity | Official report | Full write-up |
 | --- | --- | --- | --- |
+| Plether | Critical | [#99526: VPI rebate reserve is left out of Junior NAV although its clawback is guaranteed](https://reports.immunefi.com/plether/99526-sc-critical-vpi-rebate-reserve-is-left-out-of-junior-nav-although-its-clawback-is-guaranteed-so-an-lp-entry-timed-before-the-close-takes-the-incumbents-principal) | [T3-012](https://tradi3.com/findings/t3-012-plether-vpi-rebate-nav/) · [Repo summary](findings/2026-11-plether-perps.md) |
+| Plether | Critical | [#99499: Successful Junior mints overflow virtual-share headroom and permanently freeze funds](https://reports.immunefi.com/plether/99499-sc-critical-successful-junior-mints-overflow-virtual-share-headroom-and-permanently-freeze-funds) | [T3-013](https://tradi3.com/findings/t3-013-plether-virtual-share-freeze/) |
+| Plether | Critical | [#97621: Refundable VPI sits in Junior NAV, leaving remaining LPs funding the close rebate](https://reports.immunefi.com/plether/97621-sc-critical-refundable-vpi-sits-in-junior-nav-so-an-lp-exit-settled-before-the-close-leaves-the-remaining-lps-funding-the-rebate) | [T3-014](https://tradi3.com/findings/t3-014-plether-refundable-vpi-exit/) |
+| Plether | High | [#99574: Leftover recapitalization intent settles against trading revenue and pays Senior above HWM](https://reports.immunefi.com/plether/99574-sc-high-a-leftover-recapitalization-intent-is-settled-against-later-trading-revenue-and-paid-to-senior-above-its-high-water-mark) | [T3-015](https://tradi3.com/findings/t3-015-plether-recapitalization-intent/) |
+| Plether | High | [#99208: Close VPI is waived only at exactly zero net depth, confiscating collateral just above zero](https://reports.immunefi.com/plether/99208-sc-high-close-vpi-is-waived-only-at-exactly-zero-net-depth-so-just-above-zero-an-ordinary-close-takes-the-trader-s-whole-collateral-and-the-order-of-closes-decides-who-loses-it) | [T3-016](https://tradi3.com/findings/t3-016-plether-close-vpi-depth-cliff/) |
+| Plether | High | [#100034: Unpaid mark refresh plus frozen regime past `fadMaxStaleness` bricks exits for 33 h](https://reports.immunefi.com/plether/100034-sc-high-unpaid-mark-refresh-plus-a-frozen-regime-longer-than-fadmaxstaleness-hard-reverts-every-close-liquidation-lp-settlement-and-the-mark-refresh-itself-for-33-h-on-a-normal-weekend-with-no) | [T3-017](https://tradi3.com/findings/t3-017-plether-frozen-regime-staleness/) |
 | ENS | Critical | [#89456: Renewal route prices and displays the normalized name but signs the raw label (Chief)](https://reports.immunefi.com/ens-or-audit-competition/89456-w-a-critical-renewal-route-prices-and-displays-the-normalized-name-but-signs-the-raw-label-so) | [T3-011](https://tradi3.com/findings/t3-011-ens-renewal-normalization/) |
 | Quantus | Critical | [#89347: High-security account policy bypass through transaction tips](https://reports.immunefi.com/quantus-or-audit-competition/89347-bc-critical-high-security-accounts-can-be-drained-immediately-via-an-unbounded-tip-on-a-whitel) | [T3-007](https://tradi3.com/findings/t3-007-quantus-high-security-policy/) |
 | Quantus | High | [#90460: POS accepts a replaceable pool transaction as payment before execution](https://reports.immunefi.com/quantus-or-audit-competition/90460-w-a-high-quantus-pos-accepts-a-replaceable-pool-transaction-as-payment-before-execution) | [T3-008](https://tradi3.com/findings/t3-008-quantus-pos-payment-status/) |
